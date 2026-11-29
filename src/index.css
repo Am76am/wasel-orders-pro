@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+
+}
+
+html {
+  direction: ltr;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  
+}
+.tw-test {
+  background: red;
+  color: white;
+  padding: 40px;
+  font-size: 30px;
+  font-weight: bold;
+}
